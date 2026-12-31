@@ -19,6 +19,17 @@ Track FTTH fibre optic deployment and operator availability in France (ARCEP ope
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-fibre-france&category=integration)
 
+## Features
+
+- FTTH eligibility status, operator count, max download speed (Mbps), and deployment stage sensors
+- Config flow supporting INSEE commune code or BAN address ID
+- 24-hour polling with `aiohttp.ClientTimeout(total=15)`
+
+## Prerequisites
+
+- Home Assistant 2025.8.0 or newer
+- Outbound access to `maconnexioninternet.arcep.fr` (ARCEP open data)
+
 <!-- ha-marketplace:exclude-start -->
 ## Installation
 
