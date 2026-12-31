@@ -24,8 +24,10 @@ def parse_fibre_payload(payload: dict[str, Any]) -> dict[str, Any]:
 
 async def fetch_fibre_status(session: Any, commune_code: str, ban_id: str = "") -> dict[str, Any]:
     """Fetch fibre eligibility for a French commune or BAN address ID."""
-    query = f"ban_id={ban_id}" if ban_id else f"code_commune={commune_code}"
-    async with session.get(f"{ARCEP_API_URL}?{query}", timeout=15) as resp:
+    import aiohttp
+
+    params = {"ban_id": ban_id} if ban_id else {"code_commune": commune_code}
+    async with session.get(ARCEP_API_URL, params=params, timeout=aiohttp.ClientTimeout(total=15)) as resp:
         resp.raise_for_status()
         payload = await resp.json()
     return parse_fibre_payload(payload)
