@@ -1,0 +1,10 @@
+{
+  "entity": {
+    "sensor": {
+      "eligibility_status": { "default": "mdi:fiber-optic" },
+      "operators_count": { "default": "mdi:lan-connect" },
+      "max_speed_mbps": { "default": "mdi:speedometer" },
+      "deployment_stage": { "default": "mdi:progress-check" }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fibre France",
+        "data": {
+          "commune_code": "Code INSEE de la commune",
+          "ban_id": "Identifiant BAN"
+        }
+      }
+    },
+    "error": {
+      "missing_location": "Saisissez un code INSEE ou un identifiant BAN"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "eligibility_status": {
+        "name": "Éligibilité fibre"
+      },
+      "operators_count": {
+        "name": "Opérateurs FTTH"
+      },
+      "max_speed_mbps": {
+        "name": "Débit max descendant"
+      },
+      "deployment_stage": {
+        "name": "Stade de déploiement"
+      }
+    }
+  }
+}
