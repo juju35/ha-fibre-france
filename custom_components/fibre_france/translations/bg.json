@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Оптика във Франция",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "INSEE код на общината"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "INSEE кодът има 5 знака, напр. 75056 или 2A004.",
+      "unknown_commune": "Тази община не е известна.",
+      "cannot_connect": "Услугата не отговаря. Опитайте по-късно."
+    },
+    "abort": {
+      "already_configured": "Вече е конфигурирано"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Покритие с оптика"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Обекти с оптика"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Обекти"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Дата на данните"
       }
     }
   }

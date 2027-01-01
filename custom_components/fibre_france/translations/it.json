@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Fibra in Francia",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Codice INSEE del comune"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Un codice INSEE ha 5 caratteri, come 75056 o 2A004.",
+      "unknown_commune": "Questo comune non è conosciuto.",
+      "cannot_connect": "Il servizio non risponde. Riprova più tardi."
+    },
+    "abort": {
+      "already_configured": "Già configurato"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Copertura in fibra"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Locali con fibra"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Locali"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Data dei dati"
       }
     }
   }

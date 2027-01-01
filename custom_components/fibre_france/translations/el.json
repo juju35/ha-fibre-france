@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Οπτική ίνα στη Γαλλία",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Κωδικός INSEE του δήμου"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Ο κωδικός INSEE έχει 5 χαρακτήρες, π.χ. 75056 ή 2A004.",
+      "unknown_commune": "Αυτός ο δήμος δεν είναι γνωστός.",
+      "cannot_connect": "Η υπηρεσία δεν απαντά. Δοκιμάστε αργότερα."
+    },
+    "abort": {
+      "already_configured": "Έχει ήδη ρυθμιστεί"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Κάλυψη οπτικής ίνας"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Χώροι με οπτική ίνα"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Χώροι"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Ημερομηνία δεδομένων"
       }
     }
   }

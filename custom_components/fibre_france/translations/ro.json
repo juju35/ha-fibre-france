@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Fibră în Franța",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Codul INSEE al comunei"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Un cod INSEE are 5 caractere, de exemplu 75056 sau 2A004.",
+      "unknown_commune": "Această comună nu este cunoscută.",
+      "cannot_connect": "Serviciul nu răspunde. Încercați mai târziu."
+    },
+    "abort": {
+      "already_configured": "Deja configurat"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Acoperire cu fibră"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Spații cu fibră"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Spații"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Data datelor"
       }
     }
   }

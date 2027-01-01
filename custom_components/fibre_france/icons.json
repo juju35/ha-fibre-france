@@ -1,10 +1,18 @@
 {
   "entity": {
     "sensor": {
-      "eligibility_status": { "default": "mdi:fiber-optic" },
-      "operators_count": { "default": "mdi:lan-connect" },
-      "max_speed_mbps": { "default": "mdi:speedometer" },
-      "deployment_stage": { "default": "mdi:progress-check" }
+      "ftth_coverage": {
+        "default": "mdi:home-percent-outline"
+      },
+      "ftth_premises": {
+        "default": "mdi:home-group-plus"
+      },
+      "premises": {
+        "default": "mdi:home-group"
+      },
+      "data_date": {
+        "default": "mdi:calendar"
+      }
     }
   }
 }

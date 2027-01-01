@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Оптоволокно во Франции",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Код INSEE коммуны"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Код INSEE состоит из 5 символов, например 75056 или 2A004.",
+      "unknown_commune": "Эта коммуна неизвестна.",
+      "cannot_connect": "Служба не отвечает. Повторите попытку позже."
+    },
+    "abort": {
+      "already_configured": "Уже настроено"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Покрытие оптоволокном"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Помещения с оптоволокном"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Помещения"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Дата данных"
       }
     }
   }

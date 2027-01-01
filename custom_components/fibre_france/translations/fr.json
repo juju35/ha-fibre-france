@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Fibre en France",
         "data": {
-          "commune_code": "Code INSEE de la commune",
-          "ban_id": "Identifiant BAN"
+          "commune_code": "Code INSEE de la commune"
         }
       }
     },
     "error": {
-      "missing_location": "Saisissez un code INSEE ou un identifiant BAN"
+      "invalid_commune": "Un code INSEE a 5 caractères, comme 75056 ou 2A004.",
+      "unknown_commune": "Cette commune est inconnue.",
+      "cannot_connect": "Le service ne répond pas. Réessayez plus tard."
+    },
+    "abort": {
+      "already_configured": "Déjà configuré"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Éligibilité fibre"
+      "ftth_coverage": {
+        "name": "Couverture fibre"
       },
-      "operators_count": {
-        "name": "Opérateurs FTTH"
+      "ftth_premises": {
+        "name": "Locaux éligibles à la fibre"
       },
-      "max_speed_mbps": {
-        "name": "Débit max descendant"
+      "premises": {
+        "name": "Locaux"
       },
-      "deployment_stage": {
-        "name": "Stade de déploiement"
+      "data_date": {
+        "name": "Date des données"
       }
     }
   }

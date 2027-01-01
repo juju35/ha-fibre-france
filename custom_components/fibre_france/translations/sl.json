@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Optika v Franciji",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Koda INSEE občine"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Koda INSEE ima 5 znakov, npr. 75056 ali 2A004.",
+      "unknown_commune": "Ta občina ni znana.",
+      "cannot_connect": "Storitev se ne odziva. Poskusite pozneje."
+    },
+    "abort": {
+      "already_configured": "Že nastavljeno"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Pokritost z optiko"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Prostori z optiko"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Prostori"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Datum podatkov"
       }
     }
   }

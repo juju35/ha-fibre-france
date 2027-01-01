@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Glasvezel in Frankrijk",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "INSEE-code van de gemeente"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "Een INSEE-code heeft 5 tekens, zoals 75056 of 2A004.",
+      "unknown_commune": "Deze gemeente is niet bekend.",
+      "cannot_connect": "De dienst reageert niet. Probeer het later opnieuw."
+    },
+    "abort": {
+      "already_configured": "Al geconfigureerd"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Glasvezeldekking"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Adressen met glasvezel"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Adressen"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Datum van de gegevens"
       }
     }
   }

@@ -1,33 +1,51 @@
-"""ARCEP fibre eligibility client and parser."""
+"""Client of the fixed internet coverage of the towns, from the open data of the Arcep."""
 
 from __future__ import annotations
 
+import json
+from datetime import date
 from typing import Any
 
-from .const import ARCEP_API_URL
+import aiohttp
+
+from .const import API_URL, MAX_BYTES, TIMEOUT
 
 
-def parse_fibre_payload(payload: dict[str, Any]) -> dict[str, Any]:
-    """Normalize ARCEP fibre eligibility response."""
-    operators = payload.get("operators") or []
-    ftth_ops = [op for op in operators if str(op.get("tech", "")).upper() == "FTTH"]
-    speeds = [int(op.get("max_down_mbps") or 0) for op in operators]
-    stage = payload.get("deployment_stage") or ("deployed" if ftth_ops else "planned")
-    status = "eligible" if ftth_ops else str(payload.get("status") or "not_eligible")
-    return {
-        "eligibility_status": status,
-        "operators_count": len(ftth_ops),
-        "max_speed_mbps": max(speeds, default=0),
-        "deployment_stage": stage,
-    }
+class ApiError(Exception):
+    """The service did not answer, or not with what was expected."""
 
 
-async def fetch_fibre_status(session: Any, commune_code: str, ban_id: str = "") -> dict[str, Any]:
-    """Fetch fibre eligibility for a French commune or BAN address ID."""
-    import aiohttp
+class UnknownCommune(ApiError):
+    """No town has this code."""
 
-    params = {"ban_id": ban_id} if ban_id else {"code_commune": commune_code}
-    async with session.get(ARCEP_API_URL, params=params, timeout=aiohttp.ClientTimeout(total=15)) as resp:
-        resp.raise_for_status()
-        payload = await resp.json()
-    return parse_fibre_payload(payload)
+
+def parse_coverage(payload: Any) -> dict[str, Any]:
+    """The fibre of a town: the premises it reaches, and their share."""
+    try:
+        fibre = payload["technologies"]["ftth"]
+        return {
+            "name": str(payload["commune"]),
+            "premises": int(payload["locaux"]),
+            "ftth_premises": int(fibre["eligibles"]),
+            "ftth_coverage": float(fibre["couverture"]),
+            "data_date": date.fromisoformat(payload["millesime"]),
+        }
+    except (KeyError, TypeError, ValueError) as err:
+        raise ApiError("Unexpected answer") from err
+
+
+async def fetch_coverage(session: aiohttp.ClientSession, commune: str) -> dict[str, Any]:
+    """The coverage of a town, by its INSEE code."""
+    try:
+        async with session.get(f"{API_URL}{commune}", timeout=aiohttp.ClientTimeout(total=TIMEOUT)) as resp:
+            if resp.status in (400, 404):
+                raise UnknownCommune(commune)
+            resp.raise_for_status()
+            body = bytearray()
+            async for chunk in resp.content.iter_chunked(65536):
+                body += chunk
+                if len(body) > MAX_BYTES:
+                    raise ApiError("The answer is too large")
+            return parse_coverage(json.loads(body))
+    except (aiohttp.ClientError, TimeoutError, ValueError) as err:
+        raise ApiError(f"{type(err).__name__} from the service") from err

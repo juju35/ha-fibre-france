@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Fiber i Frankrike",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Kommunens INSEE-kod"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "En INSEE-kod har 5 tecken, t.ex. 75056 eller 2A004.",
+      "unknown_commune": "Kommunen är inte känd.",
+      "cannot_connect": "Tjänsten svarar inte. Försök igen senare."
+    },
+    "abort": {
+      "already_configured": "Redan konfigurerad"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Fibertäckning"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Adresser med fiber"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Adresser"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Datum för data"
       }
     }
   }

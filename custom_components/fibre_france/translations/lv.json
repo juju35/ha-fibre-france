@@ -2,30 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Fibre France",
+        "title": "Optika Francijā",
         "data": {
-          "commune_code": "INSEE commune code",
-          "ban_id": "BAN address ID"
+          "commune_code": "Pašvaldības INSEE kods"
         }
       }
     },
     "error": {
-      "missing_location": "Provide a commune code or BAN ID"
+      "invalid_commune": "INSEE kodā ir 5 rakstzīmes, piem., 75056 vai 2A004.",
+      "unknown_commune": "Šī pašvaldība nav zināma.",
+      "cannot_connect": "Pakalpojums neatbild. Mēģiniet vēlāk."
+    },
+    "abort": {
+      "already_configured": "Jau konfigurēts"
     }
   },
   "entity": {
     "sensor": {
-      "eligibility_status": {
-        "name": "Eligibility status"
+      "ftth_coverage": {
+        "name": "Optikas pārklājums"
       },
-      "operators_count": {
-        "name": "FTTH operators"
+      "ftth_premises": {
+        "name": "Telpas ar optiku"
       },
-      "max_speed_mbps": {
-        "name": "Max download speed"
+      "premises": {
+        "name": "Telpas"
       },
-      "deployment_stage": {
-        "name": "Deployment stage"
+      "data_date": {
+        "name": "Datu datums"
       }
     }
   }
