@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Światłowód we Francji",
+        "data": {
+          "commune_code": "Kod INSEE gminy"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Kod INSEE ma 5 znaków, np. 75056 lub 2A004.",
+      "unknown_commune": "Ta gmina nie jest znana.",
+      "cannot_connect": "Usługa nie odpowiada. Spróbuj później."
+    },
+    "abort": {
+      "already_configured": "Już skonfigurowano"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Zasięg światłowodu"
+      },
+      "ftth_premises": {
+        "name": "Lokale ze światłowodem"
+      },
+      "premises": {
+        "name": "Lokale"
+      },
+      "data_date": {
+        "name": "Data danych"
+      }
+    }
+  }
+}

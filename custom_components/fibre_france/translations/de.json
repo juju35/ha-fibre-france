@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Glasfaser in Frankreich",
+        "data": {
+          "commune_code": "INSEE-Code der Gemeinde"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Ein INSEE-Code hat 5 Zeichen, z. B. 75056 oder 2A004.",
+      "unknown_commune": "Diese Gemeinde ist nicht bekannt.",
+      "cannot_connect": "Der Dienst antwortet nicht. Versuche es später erneut."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Glasfaserabdeckung"
+      },
+      "ftth_premises": {
+        "name": "Anschlüsse mit Glasfaser"
+      },
+      "premises": {
+        "name": "Anschlüsse"
+      },
+      "data_date": {
+        "name": "Stand der Daten"
+      }
+    }
+  }
+}

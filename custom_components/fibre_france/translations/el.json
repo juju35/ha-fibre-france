@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Οπτική ίνα στη Γαλλία",
+        "data": {
+          "commune_code": "Κωδικός INSEE του δήμου"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Ο κωδικός INSEE έχει 5 χαρακτήρες, π.χ. 75056 ή 2A004.",
+      "unknown_commune": "Αυτός ο δήμος δεν είναι γνωστός.",
+      "cannot_connect": "Η υπηρεσία δεν απαντά. Δοκιμάστε αργότερα."
+    },
+    "abort": {
+      "already_configured": "Έχει ήδη ρυθμιστεί"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Κάλυψη οπτικής ίνας"
+      },
+      "ftth_premises": {
+        "name": "Χώροι με οπτική ίνα"
+      },
+      "premises": {
+        "name": "Χώροι"
+      },
+      "data_date": {
+        "name": "Ημερομηνία δεδομένων"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fibre en France",
+        "data": {
+          "commune_code": "Code INSEE de la commune"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Un code INSEE a 5 caractères, comme 75056 ou 2A004.",
+      "unknown_commune": "Cette commune est inconnue.",
+      "cannot_connect": "Le service ne répond pas. Réessayez plus tard."
+    },
+    "abort": {
+      "already_configured": "Déjà configuré"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Couverture fibre"
+      },
+      "ftth_premises": {
+        "name": "Locaux éligibles à la fibre"
+      },
+      "premises": {
+        "name": "Locaux"
+      },
+      "data_date": {
+        "name": "Date des données"
+      }
+    }
+  }
+}

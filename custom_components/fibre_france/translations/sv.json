@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fiber i Frankrike",
+        "data": {
+          "commune_code": "Kommunens INSEE-kod"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "En INSEE-kod har 5 tecken, t.ex. 75056 eller 2A004.",
+      "unknown_commune": "Kommunen är inte känd.",
+      "cannot_connect": "Tjänsten svarar inte. Försök igen senare."
+    },
+    "abort": {
+      "already_configured": "Redan konfigurerad"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Fibertäckning"
+      },
+      "ftth_premises": {
+        "name": "Adresser med fiber"
+      },
+      "premises": {
+        "name": "Adresser"
+      },
+      "data_date": {
+        "name": "Datum för data"
+      }
+    }
+  }
+}

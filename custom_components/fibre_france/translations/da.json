@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fiber i Frankrig",
+        "data": {
+          "commune_code": "Kommunens INSEE-kode"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "En INSEE-kode har 5 tegn, f.eks. 75056 eller 2A004.",
+      "unknown_commune": "Denne kommune er ikke kendt.",
+      "cannot_connect": "Tjenesten svarer ikke. Prøv igen senere."
+    },
+    "abort": {
+      "already_configured": "Allerede konfigureret"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Fiberdækning"
+      },
+      "ftth_premises": {
+        "name": "Adresser med fiber"
+      },
+      "premises": {
+        "name": "Adresser"
+      },
+      "data_date": {
+        "name": "Dataenes dato"
+      }
+    }
+  }
+}

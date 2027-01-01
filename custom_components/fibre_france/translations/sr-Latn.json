@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Optika u Francuskoj",
+        "data": {
+          "commune_code": "INSEE kod opštine"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "INSEE kod ima 5 znakova, npr. 75056 ili 2A004.",
+      "unknown_commune": "Ova opština nije poznata.",
+      "cannot_connect": "Usluga ne odgovara. Pokušajte kasnije."
+    },
+    "abort": {
+      "already_configured": "Već je podešeno"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Pokrivenost optikom"
+      },
+      "ftth_premises": {
+        "name": "Objekti sa optikom"
+      },
+      "premises": {
+        "name": "Objekti"
+      },
+      "data_date": {
+        "name": "Datum podataka"
+      }
+    }
+  }
+}

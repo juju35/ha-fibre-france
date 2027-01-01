@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Optika Francijā",
+        "data": {
+          "commune_code": "Pašvaldības INSEE kods"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "INSEE kodā ir 5 rakstzīmes, piem., 75056 vai 2A004.",
+      "unknown_commune": "Šī pašvaldība nav zināma.",
+      "cannot_connect": "Pakalpojums neatbild. Mēģiniet vēlāk."
+    },
+    "abort": {
+      "already_configured": "Jau konfigurēts"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Optikas pārklājums"
+      },
+      "ftth_premises": {
+        "name": "Telpas ar optiku"
+      },
+      "premises": {
+        "name": "Telpas"
+      },
+      "data_date": {
+        "name": "Datu datums"
+      }
+    }
+  }
+}

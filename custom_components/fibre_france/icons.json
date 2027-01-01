@@ -1,0 +1,18 @@
+{
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "default": "mdi:home-percent-outline"
+      },
+      "ftth_premises": {
+        "default": "mdi:home-group-plus"
+      },
+      "premises": {
+        "default": "mdi:home-group"
+      },
+      "data_date": {
+        "default": "mdi:calendar"
+      }
+    }
+  }
+}

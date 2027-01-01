@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Оптоволокно у Франції",
+        "data": {
+          "commune_code": "Код INSEE комуни"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Код INSEE має 5 символів, наприклад 75056 або 2A004.",
+      "unknown_commune": "Ця комуна невідома.",
+      "cannot_connect": "Служба не відповідає. Спробуйте пізніше."
+    },
+    "abort": {
+      "already_configured": "Вже налаштовано"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Покриття оптоволокном"
+      },
+      "ftth_premises": {
+        "name": "Приміщення з оптоволокном"
+      },
+      "premises": {
+        "name": "Приміщення"
+      },
+      "data_date": {
+        "name": "Дата даних"
+      }
+    }
+  }
+}

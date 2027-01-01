@@ -1,0 +1,11 @@
+{
+  "name": "Fibre France",
+  "content_in_root": false,
+  "render_readme": true,
+  "zip_release": true,
+  "filename": "fibre_france.zip",
+  "homeassistant": "2025.8.0",
+  "country": [
+    "FR"
+  ]
+}

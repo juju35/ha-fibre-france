@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fibra en Francia",
+        "data": {
+          "commune_code": "Código INSEE del municipio"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Un código INSEE tiene 5 caracteres, como 75056 o 2A004.",
+      "unknown_commune": "Este municipio no se conoce.",
+      "cannot_connect": "El servicio no responde. Inténtalo más tarde."
+    },
+    "abort": {
+      "already_configured": "Ya está configurado"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Cobertura de fibra"
+      },
+      "ftth_premises": {
+        "name": "Locales con fibra"
+      },
+      "premises": {
+        "name": "Locales"
+      },
+      "data_date": {
+        "name": "Fecha de los datos"
+      }
+    }
+  }
+}

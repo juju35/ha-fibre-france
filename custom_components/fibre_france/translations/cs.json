@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Optika ve Francii",
+        "data": {
+          "commune_code": "Kód INSEE obce"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Kód INSEE má 5 znaků, např. 75056 nebo 2A004.",
+      "unknown_commune": "Tato obec není známá.",
+      "cannot_connect": "Služba neodpovídá. Zkuste to později."
+    },
+    "abort": {
+      "already_configured": "Již nakonfigurováno"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Pokrytí optikou"
+      },
+      "ftth_premises": {
+        "name": "Prostory s optikou"
+      },
+      "premises": {
+        "name": "Prostory"
+      },
+      "data_date": {
+        "name": "Datum dat"
+      }
+    }
+  }
+}

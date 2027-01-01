@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Optikai hálózat Franciaországban",
+        "data": {
+          "commune_code": "A település INSEE-kódja"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Az INSEE-kód 5 karakteres, például 75056 vagy 2A004.",
+      "unknown_commune": "Ez a település nem ismert.",
+      "cannot_connect": "A szolgáltatás nem válaszol. Próbálja később."
+    },
+    "abort": {
+      "already_configured": "Már be van állítva"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Optikai lefedettség"
+      },
+      "ftth_premises": {
+        "name": "Optikával ellátott ingatlanok"
+      },
+      "premises": {
+        "name": "Ingatlanok"
+      },
+      "data_date": {
+        "name": "Az adatok dátuma"
+      }
+    }
+  }
+}

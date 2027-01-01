@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Оптика у Француској",
+        "data": {
+          "commune_code": "INSEE код општине"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "INSEE код има 5 знакова, нпр. 75056 или 2A004.",
+      "unknown_commune": "Ова општина није позната.",
+      "cannot_connect": "Услуга не одговара. Покушајте касније."
+    },
+    "abort": {
+      "already_configured": "Већ је подешено"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Покривеност оптиком"
+      },
+      "ftth_premises": {
+        "name": "Објекти са оптиком"
+      },
+      "premises": {
+        "name": "Објекти"
+      },
+      "data_date": {
+        "name": "Датум података"
+      }
+    }
+  }
+}

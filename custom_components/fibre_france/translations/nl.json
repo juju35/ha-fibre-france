@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Glasvezel in Frankrijk",
+        "data": {
+          "commune_code": "INSEE-code van de gemeente"
+        }
+      }
+    },
+    "error": {
+      "invalid_commune": "Een INSEE-code heeft 5 tekens, zoals 75056 of 2A004.",
+      "unknown_commune": "Deze gemeente is niet bekend.",
+      "cannot_connect": "De dienst reageert niet. Probeer het later opnieuw."
+    },
+    "abort": {
+      "already_configured": "Al geconfigureerd"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ftth_coverage": {
+        "name": "Glasvezeldekking"
+      },
+      "ftth_premises": {
+        "name": "Adressen met glasvezel"
+      },
+      "premises": {
+        "name": "Adressen"
+      },
+      "data_date": {
+        "name": "Datum van de gegevens"
+      }
+    }
+  }
+}
