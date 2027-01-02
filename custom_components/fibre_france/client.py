@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 from datetime import date
-from math import isfinite
 from typing import Any
 
 import aiohttp
@@ -24,9 +23,10 @@ def parse_coverage(payload: Any) -> dict[str, Any]:
     """The fibre of a town: the premises it reaches, and their share."""
     try:
         fibre = payload["technologies"]["ftth"]
-        coverage = float(fibre["couverture"])
-        if not isfinite(coverage) or not 0 <= coverage <= 100:
-            raise ApiError("Invalid coverage percentage")
+        coverage: float | None = float(fibre["couverture"])
+        # A share that cannot be is not shown; the counts beside it still are.
+        if not 0 <= coverage <= 100:
+            coverage = None
         return {
             "name": str(payload["commune"]),
             "premises": int(payload["locaux"]),
