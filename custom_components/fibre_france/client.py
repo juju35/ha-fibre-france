@@ -23,14 +23,18 @@ def parse_coverage(payload: Any) -> dict[str, Any]:
     """The fibre of a town: the premises it reaches, and their share."""
     try:
         fibre = payload["technologies"]["ftth"]
+        coverage: float | None = float(fibre["couverture"])
+        # A share that cannot be is not shown; the counts beside it still are.
+        if not 0 <= coverage <= 100:
+            coverage = None
         return {
             "name": str(payload["commune"]),
             "premises": int(payload["locaux"]),
             "ftth_premises": int(fibre["eligibles"]),
-            "ftth_coverage": float(fibre["couverture"]),
+            "ftth_coverage": coverage,
             "data_date": date.fromisoformat(payload["millesime"]),
         }
-    except (KeyError, TypeError, ValueError) as err:
+    except (KeyError, TypeError, ValueError, OverflowError) as err:
         raise ApiError("Unexpected answer") from err
 
 

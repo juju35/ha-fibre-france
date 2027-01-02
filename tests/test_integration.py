@@ -7,6 +7,7 @@ from homeassistant.config_entries import SOURCE_USER, ConfigEntryState
 from homeassistant.data_entry_flow import FlowResultType
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
+from custom_components.fibre_france.client import parse_coverage
 from custom_components.fibre_france.const import API_URL, CONF_COMMUNE, DOMAIN
 from custom_components.fibre_france.diagnostics import async_get_config_entry_diagnostics
 
@@ -68,3 +69,10 @@ async def test_diagnostics_do_not_tell_the_town(hass, aioclient_mock) -> None:
     assert "97.5" in found
     assert "Paris" not in found
     assert "75056" not in found
+
+
+@pytest.mark.parametrize("value", ["nan", "inf", -1, 101])
+def test_an_impossible_share_leaves_the_counts(value) -> None:
+    found = parse_coverage(ANSWER | {"technologies": {"ftth": {"eligibles": 10, "couverture": value}}})
+    assert found["ftth_coverage"] is None
+    assert found["ftth_premises"] == 10
