@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2 - 2027-01-02
 
 ### Fixes
 - A share of fibre that cannot be (under 0 or over 100 %) is unknown; the counts of premises stay

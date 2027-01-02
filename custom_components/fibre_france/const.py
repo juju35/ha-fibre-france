@@ -3,7 +3,7 @@
 from typing import Final
 
 DOMAIN: Final = "fibre_france"
-VERSION: Final = "1.0.1"
+VERSION: Final = "1.0.2"
 CONF_COMMUNE: Final = "commune_code"
 
 API_URL: Final = "https://comparateurinternet.fr/api/v1/communes/"
